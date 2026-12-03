@@ -244,3 +244,4 @@ gh api repos/Rinyin/MaaAssistantArknights/releases/tags/vNEW -q '{prerelease, dr
 | v6.22.0 | 2026-11-11 | 上游 `v6.22.0` + fork 补丁（合并基点 `901e01c60`） | `MAA.dll`、`MAA.deps.json`、`externals/System.Security.Cryptography.Pkcs.dll` | `870e47974247a3e018cc36dc3f3d260afd7ea09afae74424d6d2346430a13c5f` |
 | v6.23.0 | 2026-11-22 | 上游 `v6.23.0` + fork 补丁（合并基点 `1eabdb8ab`） | `MAA.dll` | `666159da48eac9fcd2c594c419cf3826342d8577337fbae5acd3e1bb1db149da` |
 | v6.23.2 | 2026-11-27 | 上游 `v6.23.2` + fork 补丁（合并基点 `7980fa926`） | `MAA.dll` | `eeea8c4305c52d7b2ac1501fb6ef61b7461884e5b0ebb0dc3977f39467e97efe` |
+| v6.23.3 | 2026-12-03 | 上游 `v6.23.3` + fork 补丁（合并基点 `2ad2c02e1`） | `MAA.dll` | `9c0bfc4fddb3fba4cd2ef3acdf35b1410a6cb8807cfbc963ded392894a102ad3` |
